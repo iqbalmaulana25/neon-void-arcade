@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>NEON VOID — Starfall Defender</title>
+<style>
+  html, body { margin: 0; padding: 0; background: #05060f; height: 100%; overflow: hidden; }
+  body { display: flex; align-items: center; justify-content: center; font-family: "Segoe UI", system-ui, sans-serif; }
+  #wrap { position: relative; width: min(100vw, 177.78vh); aspect-ratio: 16 / 9; }
+  canvas { width: 100%; height: 100%; display: block; background: #05060f; }
+  #hint {
+    position: absolute; left: 50%; bottom: 8px; transform: translateX(-50%);
+    color: #5f6f9f; font-size: 12px; letter-spacing: 0.14em; text-transform: uppercase;
+    pointer-events: none; white-space: nowrap;
+  }
+</style>
+</head>
+<body>
+<div id="wrap">
+  <canvas id="game" width="960" height="540"></canvas>
+  <div id="hint">Move: WASD / Arrows &nbsp;·&nbsp; Fire: Hold Space or Mouse &nbsp;·&nbsp; P: Pause</div>
+</div>
+<script type="module" src="game.js"></script>
+</body>
+</html>
